@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://visitor-badge.laobi.icu/badge?page_id=srikarprabhaskandagatla.srikarprabhaskandagatla&left_text=Profile%20Views"  /> </p>
 
-[![forthebadge](https://forthebadge.com/images/featured/featured-built-with-love.svg)](https://forthebadge.com)
-
 <hr>
 <h2>About Me</h2>
 
